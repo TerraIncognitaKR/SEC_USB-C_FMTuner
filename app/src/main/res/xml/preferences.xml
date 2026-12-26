@@ -1,0 +1,26 @@
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory app:key="general" app:title="@string/general" app:iconSpaceReserved="false">
+    <ListPreference app:key="bitrate" app:title="@string/recording_quality" app:icon="@drawable/ic_record" app:persistent="false"/>
+    <ListPreference app:key="playback_mode" app:title="@string/playback_mode" app:icon="@drawable/ic_volume" app:persistent="false"/>
+    <ListPreference app:key="standard" app:title="@string/media_mode" app:icon="@drawable/ic_settings" app:persistent="false"/>
+    <SwitchPreferenceCompat app:key="mono" app:title="@string/force_mono" app:summary="@string/mono_desc" app:icon="@drawable/ic_mono" app:persistent="false"/>
+    <ListPreference app:key="band" app:title="@string/band" app:icon="@drawable/ic_rds" app:persistent="false"/>
+    <ListPreference app:key="spacing" app:title="@string/channel_spacing" app:icon="@drawable/ic_settings" app:persistent="false"/>
+    <ListPreference app:key="monitor_db" app:title="@string/monitor_gain" app:icon="@drawable/ic_volume" app:persistent="false"/>
+    <SwitchPreferenceCompat app:key="live_rssi" app:title="@string/live_rssi" app:summary="@string/live_rssi_desc" app:icon="@drawable/ic_rds" app:persistent="false"/>
+    <ListPreference app:key="app_language" app:title="@string/language" app:icon="@drawable/ic_language" app:persistent="false"/>
+    </PreferenceCategory>
+    <PreferenceCategory app:title="@string/station_backup" app:iconSpaceReserved="false">
+        <Preference app:key="export_stations" app:title="@string/station_export" app:summary="@string/station_export_desc" app:iconSpaceReserved="false" app:persistent="false"/>
+        <Preference app:key="import_stations" app:title="@string/station_import" app:summary="@string/station_import_summary" app:iconSpaceReserved="false" app:persistent="false"/>
+    </PreferenceCategory>
+    <PreferenceCategory app:key="developer_options" app:title="@string/developer_options" app:isPreferenceVisible="false" app:iconSpaceReserved="false">
+    <Preference app:key="usb_log" app:title="@string/usb_log" app:summary="@string/usb_details" app:icon="@drawable/ic_usb" app:persistent="false"/>
+    <Preference app:key="fm_register_dump" app:title="@string/register_dump" app:summary="@string/register_dump_desc" app:icon="@drawable/ic_usb" app:persistent="false"/>
+    </PreferenceCategory>
+    <PreferenceCategory app:title="@string/about" app:iconSpaceReserved="false">
+        <Preference app:key="app_name" app:title="@string/app_name_label" app:summary="@string/app_name" app:selectable="false" app:iconSpaceReserved="false"/>
+        <Preference app:key="version" app:title="@string/app_version" app:persistent="false" app:iconSpaceReserved="false"/>
+        <Preference app:key="github" app:title="@string/github" app:summary="@string/github_repo" app:icon="@drawable/ic_external_link" app:persistent="false"/>
+    </PreferenceCategory>
+</PreferenceScreen>

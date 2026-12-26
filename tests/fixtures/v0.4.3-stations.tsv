@@ -1,0 +1,7 @@
+EO-IC100-STATIONS	1	3	2
+P	6400	
+P	8910	한국 FM\t라디오\\hello\n\r
+P	10800	Station 🎵
+F	8910	독립 이름
+F	10025	50 kHz
+END
